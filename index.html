@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quiz Agrinho</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background-color:#f0f8f0;
+    margin:0;
+    padding:20px;
+}
+
+.container{
+    max-width:900px;
+    margin:auto;
+    background:#fff;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+h1{
+    text-align:center;
+    color:#2e7d32;
+}
+
+.pergunta{
+    margin-bottom:25px;
+    padding:15px;
+    background:#f9fff9;
+    border-left:5px solid #2e7d32;
+    border-radius:5px;
+}
+
+button{
+    background:#2e7d32;
+    color:white;
+    border:none;
+    padding:12px 20px;
+    font-size:16px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#1b5e20;
+}
+
+#resultado{
+    margin-top:20px;
+    padding:15px;
+    border-radius:10px;
+    background:#e8f5e9;
+    font-size:16px;
+    color:#1b5e20;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🌱 Quiz Agrinho 🌱</h1>
+
+<!-- 1 a 10 -->
+<div class="pergunta">
+<h3>1. O que significa agronegócio?</h3>
+<label><input type="radio" name="q1" value="c"> Conjunto de atividades ligadas à produção agrícola e pecuária</label><br>
+<label><input type="radio" name="q1" value="a"> Apenas cultivo de soja</label><br>
+<label><input type="radio" name="q1" value="b"> Apenas criação de animais</label>
+</div>
+
+<div class="pergunta">
+<h3>2. Qual é uma das principais culturas agrícolas do Brasil?</h3>
+<label><input type="radio" name="q2" value="a"> Trigo</label><br>
+<label><input type="radio" name="q2" value="c"> Soja</label><br>
+<label><input type="radio" name="q2" value="b"> Cevada</label>
+</div>
+
+<div class="pergunta">
+<h3>3. O que é agricultura sustentável?</h3>
+<label><input type="radio" name="q3" value="c"> Produção que preserva os recursos naturais</label><br>
+<label><input type="radio" name="q3" value="a"> Uso excessivo de defensivos</label><br>
+<label><input type="radio" name="q3" value="b"> Produção sem planejamento</label>
+</div>
+
+<div class="pergunta">
+<h3>4. Qual animal é amplamente criado para produção de carne bovina?</h3>
+<label><input type="radio" name="q4" value="c"> Gado</label><br>
+<label><input type="radio" name="q4" value="a"> Cavalo</label><br>
+<label><input type="radio" name="q4" value="b"> Ovelha</label>
+</div>
+
+<div class="pergunta">
+<h3>5. O que é irrigação?</h3>
+<label><input type="radio" name="q5" value="a"> Colheita mecanizada</label><br>
+<label><input type="radio" name="q5" value="c"> Fornecimento de água às plantações</label><br>
+<label><input type="radio" name="q5" value="b"> Aplicação de fertilizantes</label>
+</div>
+
+<div class="pergunta">
+<h3>6. Qual máquina agrícola é utilizada para colher grãos?</h3>
+<label><input type="radio" name="q6" value="a"> Trator</label><br>
+<label><input type="radio" name="q6" value="c"> Colheitadeira</label><br>
+<label><input type="radio" name="q6" value="b"> Pulverizador</label>
+</div>
+
+<div class="pergunta">
+<h3>7. Qual recurso natural é essencial para as plantas?</h3>
+<label><input type="radio" name="q7" value="c"> Água</label><br>
+<label><input type="radio" name="q7" value="a"> Pedra</label><br>
+<label><input type="radio" name="q7" value="b"> Areia</label>
+</div>
+
+<div class="pergunta">
+<h3>8. O que é pecuária?</h3>
+<label><input type="radio" name="q8" value="a"> Cultivo de frutas</label><br>
+<label><input type="radio" name="q8" value="c"> Criação de animais</label><br>
+<label><input type="radio" name="q8" value="b"> Produção de máquinas</label>
+</div>
+
+<div class="pergunta">
+<h3>9. Qual produto vem da cana-de-açúcar?</h3>
+<label><input type="radio" name="q9" value="a"> Café</label><br>
+<label><input type="radio" name="q9" value="c"> Etanol</label><br>
+<label><input type="radio" name="q9" value="b"> Leite</label>
+</div>
+
+<div class="pergunta">
+<h3>10. Sustentabilidade no campo significa:</h3>
+<label><input type="radio" name="q10" value="c"> Produzir preservando o meio ambiente</label><br>
+<label><input type="radio" name="q10" value="a"> Produzir sem controle</label><br>
+<label><input type="radio" name="q10" value="b"> Usar todos os recursos naturais</label>
+</div>
+
+<!-- 11 a 15 (mais difíceis) -->
+<div class="pergunta">
+<h3>11. O que são defensivos agrícolas?</h3>
+<label><input type="radio" name="q11" value="a"> Ferramentas de colheita</label><br>
+<label><input type="radio" name="q11" value="c"> Produtos usados para controlar pragas</label><br>
+<label><input type="radio" name="q11" value="b"> Máquinas de irrigação</label>
+</div>
+
+<div class="pergunta">
+<h3>12. O que significa monocultura?</h3>
+<label><input type="radio" name="q12" value="a"> Plantar várias culturas ao mesmo tempo</label><br>
+<label><input type="radio" name="q12" value="c"> Cultivo de uma única espécie agrícola</label><br>
+<label><input type="radio" name="q12" value="b"> Criação de animais diferentes</label>
+</div>
+
+<div class="pergunta">
+<h3>13. Qual é o objetivo da rotação de culturas?</h3>
+<label><input type="radio" name="q13" value="c"> Preservar o solo e melhorar produtividade</label><br>
+<label><input type="radio" name="q13" value="a"> Aumentar pesticidas</label><br>
+<label><input type="radio" name="q13" value="b"> Plantar sempre a mesma cultura</label>
+</div>
+
+<div class="pergunta">
+<h3>14. O que é agricultura de precisão?</h3>
+<label><input type="radio" name="q14" value="c"> Uso de tecnologia para otimizar produção</label><br>
+<label><input type="radio" name="q14" value="a"> Plantio manual sem tecnologia</label><br>
+<label><input type="radio" name="q14" value="b"> Criação de animais sem controle</label>
+</div>
+
+<div class="pergunta">
+<h3>15. O que mais influencia a produtividade agrícola?</h3>
+<label><input type="radio" name="q15" value="a"> Cor das plantas</label><br>
+<label><input type="radio" name="q15" value="c"> Solo, clima e tecnologia</label><br>
+<label><input type="radio" name="q15" value="b"> Tamanho da fazenda apenas</label>
+</div>
+
+<button onclick="corrigirQuiz()">Ver Resultado</button>
+
+<div id="resultado"></div>
+
+</div>
+
+<script>
+function corrigirQuiz() {
+    let pontos = 0;
+
+    for(let i = 1; i <= 15; i++){
+        if(document.querySelector('input[name="q'+i+'"]:checked')?.value === "c"){
+            pontos++;
+        }
+    }
+
+    document.getElementById("resultado").innerHTML = `
+        <h2>🏆 Você acertou ${pontos} de 15 perguntas!</h2>
+
+        <p>🌱 O agronegócio é fundamental para a economia brasileira, produzindo alimentos, matérias-primas e empregos.</p>
+
+        <p>🚜 O Programa Agrinho incentiva estudantes a aprenderem sobre cidadania, sustentabilidade e a importância do campo para a sociedade.</p>
+
+        <p>🌎 O agro moderno usa tecnologia e sustentabilidade para aumentar a produção sem prejudicar o meio ambiente.</p>
+    `;
+}
+</script>
+
+</body>
+</html>
