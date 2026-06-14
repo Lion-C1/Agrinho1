@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quiz Agrinho</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background-color:#f0f8f0;
+    margin:0;
+    padding:20px;
+}
+
+.container{
+    max-width:900px;
+    margin:auto;
+    background:#fff;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+h1{
+    text-align:center;
+    color:#2e7d32;
+}
+
+.pergunta{
+    margin-bottom:25px;
+    padding:15px;
+    background:#f9fff9;
+    border-left:5px solid #2e7d32;
+    border-radius:5px;
+}
+
+h3{
+    color:#333;
+}
+
+label{
+    display:block;
+    margin:8px 0;
+}
+
+button{
+    background:#2e7d32;
+    color:white;
+    border:none;
+    padding:12px 20px;
+    font-size:16px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#1b5e20;
+}
+
+#resultado{
+    margin-top:20px;
+    font-size:22px;
+    font-weight:bold;
+    color:#2e7d32;
+    text-align:center;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+
+<h1>🌱 Quiz Agrinho 🌱</h1>
+
+<div class="pergunta">
+<h3>1. O que significa agronegócio?</h3>
+<label><input type="radio" name="q1" value="c"> Conjunto de atividades ligadas à produção agrícola e pecuária</label>
+<label><input type="radio" name="q1" value="a"> Apenas cultivo de soja</label>
+<label><input type="radio" name="q1" value="b"> Apenas criação de animais</label>
+</div>
+
+<div class="pergunta">
+<h3>2. Qual é uma das principais culturas agrícolas do Brasil?</h3>
+<label><input type="radio" name="q2" value="a"> Trigo</label>
+<label><input type="radio" name="q2" value="c"> Soja</label>
+<label><input type="radio" name="q2" value="b"> Cevada</label>
+</div>
+
+<div class="pergunta">
+<h3>3. O que é agricultura sustentável?</h3>
+<label><input type="radio" name="q3" value="c"> Produção que preserva os recursos naturais</label>
+<label><input type="radio" name="q3" value="a"> Uso excessivo de defensivos</label>
+<label><input type="radio" name="q3" value="b"> Produção sem planejamento</label>
+</div>
+
+<div class="pergunta">
+<h3>4. Qual animal é amplamente criado para produção de carne bovina?</h3>
+<label><input type="radio" name="q4" value="c"> Gado</label>
+<label><input type="radio" name="q4" value="a"> Cavalo</label>
+<label><input type="radio" name="q4" value="b"> Ovelha</label>
+</div>
+
+<div class="pergunta">
+<h3>5. O que é irrigação?</h3>
+<label><input type="radio" name="q5" value="a"> Colheita mecanizada</label>
+<label><input type="radio" name="q5" value="c"> Fornecimento de água às plantações</label>
+<label><input type="radio" name="q5" value="b"> Aplicação de fertilizantes</label>
+</div>
+
+<div class="pergunta">
+<h3>6. Qual máquina agrícola é utilizada para colher grãos?</h3>
+<label><input type="radio" name="q6" value="a"> Trator</label>
+<label><input type="radio" name="q6" value="c"> Colheitadeira</label>
+<label><input type="radio" name="q6" value="b"> Pulverizador</label>
+</div>
+
+<div class="pergunta">
+<h3>7. Qual recurso natural é essencial para o crescimento das plantas?</h3>
+<label><input type="radio" name="q7" value="c"> Água</label>
+<label><input type="radio" name="q7" value="a"> Pedra</label>
+<label><input type="radio" name="q7" value="b"> Areia</label>
+</div>
+
+<div class="pergunta">
+<h3>8. O que é pecuária?</h3>
+<label><input type="radio" name="q8" value="a"> Cultivo de frutas</label>
+<label><input type="radio" name="q8" value="c"> Criação de animais para produção</label>
+<label><input type="radio" name="q8" value="b"> Produção de máquinas agrícolas</label>
+</div>
+
+<div class="pergunta">
+<h3>9. Qual destes produtos é originado da cana-de-açúcar?</h3>
+<label><input type="radio" name="q9" value="a"> Café</label>
+<label><input type="radio" name="q9" value="c"> Etanol</label>
+<label><input type="radio" name="q9" value="b"> Leite</label>
+</div>
+
+<div class="pergunta">
+<h3>10. O que significa sustentabilidade no campo?</h3>
+<label><input type="radio" name="q10" value="c"> Produzir preservando o meio ambiente para as futuras gerações</label>
+<label><input type="radio" name="q10" value="a"> Produzir sem planejamento</label>
+<label><input type="radio" name="q10" value="b"> Utilizar todos os recursos naturais sem controle</label>
+</div>
+
+<button onclick="corrigirQuiz()">Ver Resultado</button>
+
+<div id="resultado"></div>
+
+</div>
+
+<script>
+function corrigirQuiz() {
+    let pontos = 0;
+
+    if(document.querySelector('input[name="q1"]:checked')?.value === "c") pontos++;
+    if(document.querySelector('input[name="q2"]:checked')?.value === "c") pontos++;
+    if(document.querySelector('input[name="q3"]:checked')?.value === "c") pontos++;
+    if(document.querySelector('input[name="q4"]:checked')?.value === "c") pontos++;
+    if(document.querySelector('input[name="q5"]:checked')?.value === "c") pontos++;
+    if(document.querySelector('input[name="q6"]:checked')?.value === "c") pontos++;
+    if(document.querySelector('input[name="q7"]:checked')?.value === "c") pontos++;
+    if(document.querySelector('input[name="q8"]:checked')?.value === "c") pontos++;
+    if(document.querySelector('input[name="q9"]:checked')?.value === "c") pontos++;
+    if(document.querySelector('input[name="q10"]:checked')?.value === "c") pontos++;
+
+    document.getElementById("resultado").innerHTML =
+    "🏆 Você acertou " + pontos + " de 10 perguntas!";
+}
+</script>
+
+</body>
+</html>
